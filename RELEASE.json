@@ -1,0 +1,454 @@
+{
+  "schema_version": "fde-release-1",
+  "version": "3.1.20",
+  "build_id": "7bf500df4d5633238fdfde44d1b4cd66d989c98aece3ef09bd31f24f4a4a6392",
+  "files": {
+    "CONTINUIDADE.md": {
+      "bytes": 1845,
+      "sha256": "6797126e5bfab99eed2950fe65d406cbb35e9328756d94b1575b1831ddda1528"
+    },
+    "SKILL.md": {
+      "bytes": 4081,
+      "sha256": "dd46ba0668685312c8a7bdb63d1afc4f1179f39452a22afbbbf3a62454bc6a67"
+    },
+    "assets/audio-models.json": {
+      "bytes": 1808,
+      "sha256": "1654b309196c6629ddad636ba9b41053be82a8dbef16e3f215106e970a186d13"
+    },
+    "references/acceptance.md": {
+      "bytes": 3180,
+      "sha256": "4638a77bbc889c43c8f3d5041ea353168e44b6279649708cd957c49f8f2cde2a"
+    },
+    "references/acervo-pipeline.md": {
+      "bytes": 4497,
+      "sha256": "f5b2ae7ebc54b10b1067a4a8e53f76a2c5a6f16c35cb0fb44cf2540028113e84"
+    },
+    "references/architecture.md": {
+      "bytes": 3901,
+      "sha256": "526a664ff7472435fe2cff079a824c51a483ef0351ce957bd8b28d389d53fb6f"
+    },
+    "references/audio-engines.md": {
+      "bytes": 3974,
+      "sha256": "5537395b6fd70bde0f1d7cc752911a112737e28dca378ebf3da4400e61905cc5"
+    },
+    "references/audio-transcription.md": {
+      "bytes": 4506,
+      "sha256": "ed16742564cb648c57746003013b5c2993377ee8e9047f9cd72aaf75baafd798"
+    },
+    "references/audiovisual-alignment.md": {
+      "bytes": 4258,
+      "sha256": "8c11b835480274d96bdc873585478e17d161fe8a9f8e93285efa8deab122015e"
+    },
+    "references/audiovisual-sources.md": {
+      "bytes": 2601,
+      "sha256": "07700b3e72c21bcde753b4346ffcdded89a7530117d5a566ef7dac5f71afe57a"
+    },
+    "references/build.md": {
+      "bytes": 3135,
+      "sha256": "60863428a6d4931d6cbcf32eddaafcc14f5006ba7fbcc4f515bf01336b86d58b"
+    },
+    "references/capture-verification.md": {
+      "bytes": 4162,
+      "sha256": "ba1b6a7eea7ea1941913123eb67e610892898938e73370f0cf85e28ede5f1bad"
+    },
+    "references/communication.md": {
+      "bytes": 3719,
+      "sha256": "4cdd8378641973dfe54e92379caa6db11878070be5321c39140c073b18d945d8"
+    },
+    "references/context-memory.md": {
+      "bytes": 4560,
+      "sha256": "6d3052d9dcc1eeec2c90ea7a15ff2cfbc7f4f5eab1c9ec3c8ee2440626b48a08"
+    },
+    "references/conversation-cards.md": {
+      "bytes": 4456,
+      "sha256": "547ee357626dcd11b01519aae83de7c9214a25e45a9a19e43891f607682c8a62"
+    },
+    "references/conversation-lifecycle.md": {
+      "bytes": 4523,
+      "sha256": "648dd169aebdc6fe571b3c55480df918dd936cdbad79126fb193e06c4bd320f3"
+    },
+    "references/conversation-review.md": {
+      "bytes": 4493,
+      "sha256": "d0e8b7dc31f7f9c4686da711f7192f4064c1b8c77d3ac3661d35d317626a5815"
+    },
+    "references/cross-platform-guide.md": {
+      "bytes": 2703,
+      "sha256": "8282c89fe46124ccef5972feac1afaa271b816bea390b74d477f36f3bc7f3faa"
+    },
+    "references/data-contract.md": {
+      "bytes": 4199,
+      "sha256": "8529871ea6a2705e767ff6f148c48e489868a3dc9e38640d581a22b06d0dca7e"
+    },
+    "references/document-readers.md": {
+      "bytes": 4295,
+      "sha256": "e14c7b8fb3035f54464ce098610eec67c69ff78f90b98a56e43cc8780aae611a"
+    },
+    "references/evaluation.md": {
+      "bytes": 4534,
+      "sha256": "1f63f7381de0af2ba48e4d9198cbd79d1bc9d125ac68e4f47c0f487994f5afa7"
+    },
+    "references/experience.md": {
+      "bytes": 4494,
+      "sha256": "f098661b785ef6c57f69a63ef5ac2083181a74ffeaa02b6aeed706200916aded"
+    },
+    "references/foundations.md": {
+      "bytes": 3820,
+      "sha256": "dac6fe1d5d55b9eac650d06640d121e160d7b4965ead7e8f5de60f2023ee7832"
+    },
+    "references/incremental.md": {
+      "bytes": 4055,
+      "sha256": "38f15af2137e2faaa8761714bde0887b99fbf4c8695b37066a716827cae754c6"
+    },
+    "references/install.md": {
+      "bytes": 4389,
+      "sha256": "50d08ff56354c54fb6a7ba8b4e2babb9f146de97c0d5f1fe90324802fa491f76"
+    },
+    "references/maintenance-3120.md": {
+      "bytes": 2669,
+      "sha256": "de97bb69299415289dfe9744befd961f63710a850bb888af59364f2d08986107"
+    },
+    "references/matriz-naipes-cpf-cnpj.md": {
+      "bytes": 786,
+      "sha256": "5c5b610109ab9a535afefaca215c768f5e15fbe098deebb7e647253a9e49ccbf"
+    },
+    "references/memory.md": {
+      "bytes": 4530,
+      "sha256": "9434821c6950ff68bf4eedb6ce959126af122961de9636d724a5a5e69c282d73"
+    },
+    "references/naming-notes.md": {
+      "bytes": 3139,
+      "sha256": "d1cba70ba66305b5df56d2541dc8cd61019d999deba5b54a3458a9add77ddb16"
+    },
+    "references/note-revision.md": {
+      "bytes": 2095,
+      "sha256": "9ddbe52be65575d1cd56e3cfb7d88365c0702af531a17f1284dd813ccd2aa25b"
+    },
+    "references/notion-adapter.md": {
+      "bytes": 1977,
+      "sha256": "d30552bd6395b693e615720c4a628349b2d7bbd7ad3819d2ddd619d02bbca5d6"
+    },
+    "references/notion-preservation.md": {
+      "bytes": 4381,
+      "sha256": "0d23e045a83da642593f9dc60c36e3693388b736849ba6de26e0a91ef3df83c1"
+    },
+    "references/organization-memory.md": {
+      "bytes": 4250,
+      "sha256": "99433892f2ba82a853bebbd4427a63ccf355ae7b364d98350e4b1cb0f7826b60"
+    },
+    "references/para.md": {
+      "bytes": 4502,
+      "sha256": "315f1fd44df8fc47758951c7298c98a3d203de58f08cff2af599aebb63e22bd8"
+    },
+    "references/pilot.md": {
+      "bytes": 3193,
+      "sha256": "d3b020f8949f11178c5a712604719310d88d6fc3fd77dbf5fedd85b89292aa01"
+    },
+    "references/preferences.md": {
+      "bytes": 670,
+      "sha256": "3e8ae1360a99d7d6ff9c0575ea943b9afaaf7818d4fc106518bf0cc01b9bb2bd"
+    },
+    "references/prioridade-impacto-nao-fazer.md": {
+      "bytes": 1091,
+      "sha256": "eca590efd5d75122018c8c9be95e7714553963ed9b945fde2535a9989f5b66d8"
+    },
+    "references/profile.md": {
+      "bytes": 3546,
+      "sha256": "d2cfddb5b8de05f8ed3fe11791758a69c33b5053e02628b1c96da4d444915491"
+    },
+    "references/qa-continuous.md": {
+      "bytes": 2127,
+      "sha256": "d9a77ccfe55b99fb3e5217e2ca9cecc169e6194f7960a51544cbcaa2e37c2c18"
+    },
+    "references/qa-protocol.md": {
+      "bytes": 2736,
+      "sha256": "c4b488ae4aa25dd19977d336e613890ec97794d4d7d2df72008cb7626bb61fc7"
+    },
+    "references/question-cards.md": {
+      "bytes": 2938,
+      "sha256": "5ce0392c4f771149c5142054dcbf0687c4ec17bea42ae38b5aee6b7cf49dbc71"
+    },
+    "references/regra-contra-ponto.md": {
+      "bytes": 887,
+      "sha256": "96ae25cd55a502f1decb505e7d957ad886602c6f4bd49a47f03bd941c9b05c7c"
+    },
+    "references/retrieval.md": {
+      "bytes": 2961,
+      "sha256": "f91408e38ebc1a89b6d1b6c0af6da4c31cf9ee629c86544f248365c1d332c2ce"
+    },
+    "references/round-contract.md": {
+      "bytes": 4519,
+      "sha256": "6326bba7491a85ec6d5452a8d9c262ceec6ff03ad2046e69507ee883537f1a35"
+    },
+    "references/sensitive-data-policy.md": {
+      "bytes": 1786,
+      "sha256": "cbd120984e5b32136fdf47f182b57d796a02c5542ed9bb45931a965bafa39415"
+    },
+    "references/sidecar-yaml-spec.md": {
+      "bytes": 2424,
+      "sha256": "7337c2d9e7c49032fe7d2682c5253030661e9be2fd9280c571deaac199383417"
+    },
+    "references/start.md": {
+      "bytes": 1579,
+      "sha256": "4b761616b529e6d2650de0c7a5a96c09dc5fd7e4763c7dbc975455152c1503f5"
+    },
+    "references/ste-source.md": {
+      "bytes": 3613,
+      "sha256": "55c5fdcb50e7967d0272d6feca9a80a3575663e1fd824056f99869b6ae18dbd2"
+    },
+    "references/strategic-snapshot.md": {
+      "bytes": 3652,
+      "sha256": "a68582635430650a47aa178f4af1b3f6188d950ff99b44ad5385e112573968b1"
+    },
+    "references/synthesis-prompt.md": {
+      "bytes": 2727,
+      "sha256": "31631cbce3a79ed0f688c5842185257bffc347479467c57ff68a82b6eef25080"
+    },
+    "references/synthesis-research.md": {
+      "bytes": 3664,
+      "sha256": "ab818880abba0e9bdf2ca698ae32d23dc5c033dde9c1ad1651af487b3ed4a03f"
+    },
+    "references/synthesis.md": {
+      "bytes": 4562,
+      "sha256": "eb2124a6c418b2878b706934948d7354ca92cac3c98b8710f20ba70c12d4d384"
+    },
+    "references/technical-folders.md": {
+      "bytes": 2978,
+      "sha256": "958c694f3a6722d55e51ce94556597fc04e93b9e88cb5d5440b8d9babed6f49b"
+    },
+    "references/transcript-delivery.md": {
+      "bytes": 3673,
+      "sha256": "9f54ff825805cd4a65947b87d769b72f12425587665a1d54af352d80d01082d8"
+    },
+    "references/validation.md": {
+      "bytes": 4521,
+      "sha256": "67e26b0b10636d6a72176cc1006814ced1ca08bba92f572a4ce4a2b0106efd4c"
+    },
+    "references/vault.md": {
+      "bytes": 4517,
+      "sha256": "fc3cadfb40df93f91028044bcf10215f0603036e8ddd7207b4ed9153a2a6787d"
+    },
+    "references/verification-loop.md": {
+      "bytes": 870,
+      "sha256": "763a79a822337d52a72416359d8413ee52802ee45c0ab196f6ce17e2c4a40e96"
+    },
+    "references/vibe-coding-toolkit.md": {
+      "bytes": 1876,
+      "sha256": "bbfefc303fb52d87c347b66f6da8459916d2a5980706efe0817649bb601e9399"
+    },
+    "rounds/01-perfil.md": {
+      "bytes": 2674,
+      "sha256": "79415615a447acdcb3de661c2b6112a9ec4aeee885260f0c8c296ddbe96c4e80"
+    },
+    "rounds/02-varredura.md": {
+      "bytes": 2182,
+      "sha256": "809bf58cd1834c4bea3bab63748cd1607ddb4a12c0663b4c4c1b2d7e5e6444c7"
+    },
+    "rounds/03-leitura.md": {
+      "bytes": 4012,
+      "sha256": "2cfa25d0ba83e65ec7923cce2825150530ccc91176299fb3c05fea157e6393c0"
+    },
+    "rounds/04-sintese.md": {
+      "bytes": 3814,
+      "sha256": "079bafbcb83e794650cc27903511f8a418c9dfd11d767307e7a4e156f5320f29"
+    },
+    "rounds/05-organizacao.md": {
+      "bytes": 4139,
+      "sha256": "6c10d8e425c02eefff7a0b4a96df916944131b122c0eaad288ad48ba14f53f8e"
+    },
+    "schemas/evidence.schema.json": {
+      "bytes": 1753,
+      "sha256": "e3778fc76d96f5e8f9c96744c08a5195ffd8c46d50d3c4131bb8fdd3c4a1daab"
+    },
+    "schemas/inventory.schema.json": {
+      "bytes": 1393,
+      "sha256": "4f3902bc7d46bdf942f7e4789bf081bf23a1071f82aff931f3fed51b60ff664c"
+    },
+    "scripts/acervo.py": {
+      "bytes": 21831,
+      "sha256": "3a36426b933a197114ee74393e29668c94da7cc464dacf71c5ee869e8b21a221"
+    },
+    "scripts/analyze_folder.py": {
+      "bytes": 3180,
+      "sha256": "05fefb4e88ca38f3991d3dcf600d5343a2eed82ac7e14d11b1c3f5910d2f5083"
+    },
+    "scripts/audio_contract.py": {
+      "bytes": 13418,
+      "sha256": "5721f73329c5920d122f8e8d81cc91c37db2ac82b4d16712395f319153796760"
+    },
+    "scripts/audio_policy.py": {
+      "bytes": 4351,
+      "sha256": "3eff6c4504c182db531d2cca0dd1e25c3cdb275c993d90b5daa83ec9273939b7"
+    },
+    "scripts/audit_vault.py": {
+      "bytes": 8624,
+      "sha256": "478ce9a79cbbd1b0ca1f0b48177089a6b931246b3a118092499d743b3e5ec0b3"
+    },
+    "scripts/build_vault_index.py": {
+      "bytes": 7006,
+      "sha256": "763a05ebd6645a2dcdcc85c0997c7c1531be91f5705e0c71a35b7ff82fd3cf09"
+    },
+    "scripts/conversation_review.py": {
+      "bytes": 13689,
+      "sha256": "725e3f199e49bd61f31a3cc6396a85ef1dde9a8ed6d62f4cde637b758c2fddcd"
+    },
+    "scripts/doctor.py": {
+      "bytes": 2504,
+      "sha256": "615d3bf63aad8a311d20471c7e7de67b2f0037e1c886475054e158008715b90b"
+    },
+    "scripts/experience.py": {
+      "bytes": 7866,
+      "sha256": "951e59bc0c4004d0f43d990067e464910108f4e74f65a317f4210f15ecb224dc"
+    },
+    "scripts/inventory.py": {
+      "bytes": 8741,
+      "sha256": "65457940a53b5dbb990ef2edb543c92628b7f2b475bdb2f114c84a22bf32273b"
+    },
+    "scripts/json_output.py": {
+      "bytes": 1921,
+      "sha256": "ede24542e3e63cd07a1d8e71f208d70522e5c99203104ab732dd55fc86b03d37"
+    },
+    "scripts/read_file.py": {
+      "bytes": 8295,
+      "sha256": "ad0e58ca5530fd0c0dce12e11b1d99966856e275646cd70af7738aee212b4c1d"
+    },
+    "scripts/readers/__init__.py": {
+      "bytes": 62,
+      "sha256": "fdc55507a5957f2108fb1e9e65929c91e1120b9a09770d1da05b1356e4baf885"
+    },
+    "scripts/readers/common.py": {
+      "bytes": 1863,
+      "sha256": "6325e7b18ed525596ba20bc1dca20c141f315c03b0411d2323d7a20fac300f0a"
+    },
+    "scripts/readers/image.py": {
+      "bytes": 1217,
+      "sha256": "b4da31f5c0f07e531101e487831dffaa43b3532677d597419b9e0738dfcde3a8"
+    },
+    "scripts/readers/media.py": {
+      "bytes": 6798,
+      "sha256": "bf532e4eb59d8ef16c2d38537d7b287b283f6adfe2608c275db9cdc2d57cabbb"
+    },
+    "scripts/readers/office.py": {
+      "bytes": 8979,
+      "sha256": "a27d390fe15fc58cdae2678735e73fef5c3fffb32eee4b837ebf03305e302da5"
+    },
+    "scripts/readers/pdf.py": {
+      "bytes": 3556,
+      "sha256": "69e877995e5ede6a74b7485dc3cf9fbe373a4a8e905f3ab6cbe35f5141c386d6"
+    },
+    "scripts/readers/text.py": {
+      "bytes": 1846,
+      "sha256": "f6e572cd3231a58aa40448cf16a3f80b07f582bbcc22cbe9e69bcf0e3ade9b08"
+    },
+    "scripts/release.py": {
+      "bytes": 7259,
+      "sha256": "5ab1fd9f3b13b71942e8d9111440b8ee52dfac092c54bcff8b036c9605bcc068"
+    },
+    "scripts/search_vault.py": {
+      "bytes": 2883,
+      "sha256": "83ebddb34da9e96afb4ae715932fe9194bbbf549db280b24f80bfabfcad264fa"
+    },
+    "scripts/setup.py": {
+      "bytes": 2608,
+      "sha256": "b546e3734c3be4592b2c06354333e045b9a665dc93d8d1c7fd1b90a3d0c89c14"
+    },
+    "scripts/source_delta.py": {
+      "bytes": 9468,
+      "sha256": "9a97542daccfc177e80ce90ba1aca716dd89322ef5623d0531bc44309423e252"
+    },
+    "scripts/speech_backends.py": {
+      "bytes": 9451,
+      "sha256": "abba3cf0376ad7659402053923cbaebfea14e3abb76c07b62fe25aafe5b20cda"
+    },
+    "scripts/speech_models.py": {
+      "bytes": 3906,
+      "sha256": "45792abde5a21cda3c18d8365b02a490f6ef8e36e41282d2936be7706c0ed838"
+    },
+    "scripts/triage.py": {
+      "bytes": 3388,
+      "sha256": "253d76bed2abfccab2df4766f4834c1b57150a92cf79a928f2c1cb9152674bb3"
+    },
+    "scripts/validate.py": {
+      "bytes": 3789,
+      "sha256": "0441398c2ead025f397c92857487ac9171ce0f373743cf9f7a89ba146bfd5737"
+    },
+    "tests/qa_continuous_cases.json": {
+      "bytes": 9373,
+      "sha256": "6b432e3d6ef4bd8a9cf6123fb9dbc74df2b07889a62aea331ebe22565e3ba707"
+    },
+    "tests/requirements-tested.txt": {
+      "bytes": 380,
+      "sha256": "c3e85cf75cc8901d8e91aded43e4ccd03ab067e8c620b1935473cb616b8770e1"
+    },
+    "tests/strategic_snapshot_cases.json": {
+      "bytes": 16881,
+      "sha256": "9e961543aabfe954b25c63c9f4ceaf9948b2f541e467ef972435b901975a0e37"
+    },
+    "tests/synthesis_cases.json": {
+      "bytes": 3050,
+      "sha256": "21511121556a58a7458a41122f157289baa9e11cbdde653d5167ffeff5d93a4c"
+    },
+    "tests/test_acervo.py": {
+      "bytes": 9004,
+      "sha256": "89496949cb8dcdea0f46e7b28805a8b64f46d3ec18591c28c665a282ca1602b2"
+    },
+    "tests/test_audio_contract.py": {
+      "bytes": 10065,
+      "sha256": "ae6c7dc8a0f84c3a82ad45764dbd3e7072da66199c828d4432d48bc972479836"
+    },
+    "tests/test_conversation_review.py": {
+      "bytes": 12112,
+      "sha256": "1dbd6bc72771e10bad8bb5988a7c049f50d53eca637d3203600e5b639b51aa08"
+    },
+    "tests/test_data_integrity.py": {
+      "bytes": 6920,
+      "sha256": "a8301ecc91c2918850d763766eb994739c68c72081fead22662b91e76cc9392c"
+    },
+    "tests/test_experience.py": {
+      "bytes": 3754,
+      "sha256": "e29218e4d658334accf9721bb375dfd743a7042c670a68d76a19e2c97b157631"
+    },
+    "tests/test_full_coverage.py": {
+      "bytes": 2827,
+      "sha256": "29792333eb0dd5482b1a1e4804d1c732e07507eaad497fc2c18f78ae8504ad64"
+    },
+    "tests/test_handoff_pipeline.py": {
+      "bytes": 8360,
+      "sha256": "3720bb6ed7fe029e0f02d02dfd0bfcb449567cbe68726bf46dc4c3e616182c9d"
+    },
+    "tests/test_memory_architecture.py": {
+      "bytes": 7606,
+      "sha256": "885d892533d515b406637a249a5f1cefbf4ce78de17bfbc2c989b21eba7d1218"
+    },
+    "tests/test_pipeline.py": {
+      "bytes": 20411,
+      "sha256": "9ee74554e238e40b00dab951b5a9ccd2270510b042187d3ef7fa241bbef9e224"
+    },
+    "tests/test_release.py": {
+      "bytes": 4543,
+      "sha256": "8fea683a785352ddd885c2492912c15cee63615be8fcb1291274e1ca09bdb5d3"
+    },
+    "tests/test_skill_contract.py": {
+      "bytes": 2631,
+      "sha256": "a113e065f2d4ebc336c515d8e08f7acffd14d33598029be75f95c1995259f83e"
+    },
+    "tests/test_source_delta.py": {
+      "bytes": 9792,
+      "sha256": "46f9004378923d5bc482c63f159b6d93266772e456f35bece00405fd84d55f47"
+    },
+    "tests/test_speech_profiles.py": {
+      "bytes": 12532,
+      "sha256": "ab46f33ef7b92acde381176c9da5f18421ab9d6c6f0932f6716bcc8d1194cfa3"
+    }
+  },
+  "verification": {
+    "tests_run": 159,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "markdown_checked": 62,
+    "python": "3.11.15",
+    "platform": "Darwin",
+    "agent_evaluation": "not_run",
+    "test_log": "test_changed_recreatable_source_reopens_and_new_files_not_excluded (test_acervo.AcervoTests.test_changed_recreatable_source_reopens_and_new_files_not_excluded) ... ok\ntest_discovery_resume_and_read_all_not_analysis (test_acervo.AcervoTests.test_discovery_resume_and_read_all_not_analysis) ... ok\ntest_evidence_tampering_blocked (test_acervo.AcervoTests.test_evidence_tampering_blocked) ... ok\ntest_inventory_hash_does_not_open_large_file (test_acervo.AcervoTests.test_inventory_hash_does_not_open_large_file) ... ok\ntest_large_file_not_opened_and_explicit (test_acervo.AcervoTests.test_large_file_not_opened_and_explicit) ... ok\ntest_receipt_requires_analysis_notes_and_current_version (test_acervo.AcervoTests.test_receipt_requires_analysis_notes_and_current_version) ... ok\ntest_recreatable_requires_confirmation_and_does_not_release_inbox (test_acervo.AcervoTests.test_recreatable_requires_confirmation_and_does_not_release_inbox) ... ok\ntest_source_change_during_continuation (test_acervo.AcervoTests.test_source_change_during_continuation) ... ok\ntest_symlink_excluded_and_output_inside_scope_refused (test_acervo.AcervoTests.test_symlink_excluded_and_output_inside_scope_refused) ... ok\ntest_technical_folder_is_inventoried_not_silently_excluded (test_acervo.AcervoTests.test_technical_folder_is_inventoried_not_silently_excluded) ... ok\ntest_uncertain_content_stays_readable_and_outside_scope_refused (test_acervo.AcervoTests.test_uncertain_content_stays_readable_and_outside_scope_refused) ... ok\ntest_unsupported_never_eligible (test_acervo.AcervoTests.test_unsupported_never_eligible) ... ok\ntest_visual_warning_requires_review_and_report_checks_notes (test_acervo.AcervoTests.test_visual_warning_requires_review_and_report_checks_notes) ... ok\ntest_another_source_or_changed_recording_is_blocked (test_audio_contract.AudioTests.test_another_source_or_changed_recording_is_blocked) ... ok\ntest_boolean_confirmation_is_insufficient (test_audio_contract.AudioTests.test_boolean_confirmation_is_insufficient) ... ok\ntest_erased_warnings_do_not_erase_repetition (test_audio_contract.AudioTests.test_erased_warnings_do_not_erase_repetition) ... ok\ntest_full_timed_batches_and_source_review (test_audio_contract.AudioTests.test_full_timed_batches_and_source_review) ... ok\ntest_gaps_require_explicit_disposition (test_audio_contract.AudioTests.test_gaps_require_explicit_disposition) ... ok\ntest_missing_duplicate_and_different_characters_are_blocked (test_audio_contract.AudioTests.test_missing_duplicate_and_different_characters_are_blocked) ... ok\ntest_old_receipt_with_recomputed_hashes_is_blocked (test_audio_contract.AudioTests.test_old_receipt_with_recomputed_hashes_is_blocked) ... ok\ntest_plain_old_text_cannot_replace_transcription (test_audio_contract.AudioTests.test_plain_old_text_cannot_replace_transcription) ... ok\ntest_reader_preserves_entire_artifact_and_reuses_it_for_cursor (test_audio_contract.AudioTests.test_reader_preserves_entire_artifact_and_reuses_it_for_cursor) ... ok\ntest_restart_preserves_previous_receipts_and_original (test_audio_contract.AudioTests.test_restart_preserves_previous_receipts_and_original) ... ok\ntest_review_must_bind_transcript_and_notes (test_audio_contract.AudioTests.test_review_must_bind_transcript_and_notes) ... ok\ntest_review_must_cover_recording_and_resolve_uncertainty (test_audio_contract.AudioTests.test_review_must_cover_recording_and_resolve_uncertainty) ... ok\ntest_unknown_audio_track_requires_transcription (test_audio_contract.AudioTests.test_unknown_audio_track_requires_transcription) ... ok\ntest_corrupted_ledger_gap_is_refused_without_advancing (test_conversation_review.ConversationReviewTests.test_corrupted_ledger_gap_is_refused_without_advancing) ... ok\ntest_discard_requires_reason_and_latest_note_revision_is_tracked (test_conversation_review.ConversationReviewTests.test_discard_requires_reason_and_latest_note_revision_is_tracked) ... ok\ntest_full_ordered_reconstruction_with_utf8_and_small_batches (test_conversation_review.ConversationReviewTests.test_full_ordered_reconstruction_with_utf8_and_small_batches) ... ok\ntest_legacy_cursor_or_duplicate_commit_cannot_skip_review (test_conversation_review.ConversationReviewTests.test_legacy_cursor_or_duplicate_commit_cannot_skip_review) ... ok\ntest_missing_or_reordered_section_receipt_never_advances (test_conversation_review.ConversationReviewTests.test_missing_or_reordered_section_receipt_never_advances) ... ok\ntest_note_revision_blocks_source_change_without_state_write (test_conversation_review.ConversationReviewTests.test_note_revision_blocks_source_change_without_state_write) ... ok\ntest_note_revision_blocks_unregistered_note_and_wrong_previous_version (test_conversation_review.ConversationReviewTests.test_note_revision_blocks_unregistered_note_and_wrong_previous_version) ... ok\ntest_note_revision_preserves_batches_cursor_and_old_receipt (test_conversation_review.ConversationReviewTests.test_note_revision_preserves_batches_cursor_and_old_receipt) ... ok\ntest_note_revision_receipt_tamper_blocks_finish_and_survives_append (test_conversation_review.ConversationReviewTests.test_note_revision_receipt_tamper_blocks_finish_and_survives_append) ... ok\ntest_note_revision_rejects_unreviewed_other_notes_and_keeps_uncertainties (test_conversation_review.ConversationReviewTests.test_note_revision_rejects_unreviewed_other_notes_and_keeps_uncertainties) ... ok\ntest_notes_are_verified_at_commit_and_finish (test_conversation_review.ConversationReviewTests.test_notes_are_verified_at_commit_and_finish) ... ok\ntest_partial_review_cannot_finish (test_conversation_review.ConversationReviewTests.test_partial_review_cannot_finish) ... ok\ntest_registered_source_gap_blocks_full_coverage_and_receipt_tamper_blocks (test_conversation_review.ConversationReviewTests.test_registered_source_gap_blocks_full_coverage_and_receipt_tamper_blocks) ... ok\ntest_source_append_requires_next_batch_and_changed_prefix_blocks (test_conversation_review.ConversationReviewTests.test_source_append_requires_next_batch_and_changed_prefix_blocks) ... ok\ntest_audit_existing_output_requires_explicit_replace (test_data_integrity.DataIntegrityTests.test_audit_existing_output_requires_explicit_replace) ... ok\ntest_bad_yaml_never_replaces_existing_derived_index (test_data_integrity.DataIntegrityTests.test_bad_yaml_never_replaces_existing_derived_index) ... ok\ntest_beyond_end_cursor_is_error_not_complete_read (test_data_integrity.DataIntegrityTests.test_beyond_end_cursor_is_error_not_complete_read) ... ok\ntest_image_ocr_continuation_reconstructs_text_without_loss (test_data_integrity.DataIntegrityTests.test_image_ocr_continuation_reconstructs_text_without_loss) ... ok\ntest_index_and_audit_refuse_overwriting_unrelated_json_and_markdown (test_data_integrity.DataIntegrityTests.test_index_and_audit_refuse_overwriting_unrelated_json_and_markdown) ... ok\ntest_malformed_duplicate_unsafe_or_wrongly_typed_yaml_refused (test_data_integrity.DataIntegrityTests.test_malformed_duplicate_unsafe_or_wrongly_typed_yaml_refused) ... ok\ntest_speech_respects_unit_limits_and_reports_cursor (test_data_integrity.DataIntegrityTests.test_speech_respects_unit_limits_and_reports_cursor) ... ok\ntest_traversal_error_is_not_silently_reported_as_no_notes (test_data_integrity.DataIntegrityTests.test_traversal_error_is_not_silently_reported_as_no_notes) ... ok\ntest_validation_missing_root_and_corrupt_note_return_json_errors (test_data_integrity.DataIntegrityTests.test_validation_missing_root_and_corrupt_note_return_json_errors) ... ok\ntest_yaml_flow_lists_escaped_quotes_and_date_are_preserved (test_data_integrity.DataIntegrityTests.test_yaml_flow_lists_escaped_quotes_and_date_are_preserved) ... ok\ntest_candidate_is_not_confirmed_response (test_experience.ExperienceTests.test_candidate_is_not_confirmed_response) ... ok\ntest_conflicting_active_answers_refused (test_experience.ExperienceTests.test_conflicting_active_answers_refused) ... ok\ntest_duplicate_run_or_missing_dimension_refused (test_experience.ExperienceTests.test_duplicate_run_or_missing_dimension_refused) ... ok\ntest_fact_needs_fact_check (test_experience.ExperienceTests.test_fact_needs_fact_check) ... ok\ntest_known_response_only_same_scope (test_experience.ExperienceTests.test_known_response_only_same_scope) ... ok\ntest_no_runs_is_not_pass (test_experience.ExperienceTests.test_no_runs_is_not_pass) ... ok\ntest_per_condition_counts_not_blended (test_experience.ExperienceTests.test_per_condition_counts_not_blended) ... ok\ntest_superseded_requires_existing_replacement (test_experience.ExperienceTests.test_superseded_requires_existing_replacement) ... ok\ntest_unknown_or_critical_failure_not_hidden_by_other_passes (test_experience.ExperienceTests.test_unknown_or_critical_failure_not_hidden_by_other_passes) ... ok\ntest_pdf_100_pages_all_markers_in_order (test_full_coverage.CoverageTests.test_pdf_100_pages_all_markers_in_order) ... ok\ntest_text_2000_lines_exact_reconstruction (test_full_coverage.CoverageTests.test_text_2000_lines_exact_reconstruction) ... ok\ntest_xlsx_1000_rows_exact_reconstruction (test_full_coverage.CoverageTests.test_xlsx_1000_rows_exact_reconstruction) ... ok\ntest_existing_index_requires_explicit_replace (test_handoff_pipeline.HandoffPipelineTests.test_existing_index_requires_explicit_replace) ... ok\ntest_extract_card_index_search_and_audit_preserve_original (test_handoff_pipeline.HandoffPipelineTests.test_extract_card_index_search_and_audit_preserve_original) ... ok\ntest_fresh_process_recovers_saved_checkpoint_without_source (test_handoff_pipeline.HandoffPipelineTests.test_fresh_process_recovers_saved_checkpoint_without_source) ... ok\ntest_index_never_overwrites_a_markdown_source (test_handoff_pipeline.HandoffPipelineTests.test_index_never_overwrites_a_markdown_source) ... ok\ntest_index_output_symlink_never_modifies_external_file (test_handoff_pipeline.HandoffPipelineTests.test_index_output_symlink_never_modifies_external_file) ... ok\ntest_invalid_utf8_does_not_create_an_index (test_handoff_pipeline.HandoffPipelineTests.test_invalid_utf8_does_not_create_an_index) ... ok\ntest_missing_roots_are_errors_not_empty_success (test_handoff_pipeline.HandoffPipelineTests.test_missing_roots_are_errors_not_empty_success) ... ok\ntest_root_alias_does_not_verify_child_source_symlink (test_handoff_pipeline.HandoffPipelineTests.test_root_alias_does_not_verify_child_source_symlink) ... ok\ntest_zero_search_limit_rejected (test_handoff_pipeline.HandoffPipelineTests.test_zero_search_limit_rejected) ... ok\ntest_audit_flags_human_underscore_without_changing_files (test_memory_architecture.MemoryArchitectureTests.test_audit_flags_human_underscore_without_changing_files) ... ok\ntest_audit_rejects_missing_root_instead_of_reporting_empty_success (test_memory_architecture.MemoryArchitectureTests.test_audit_rejects_missing_root_instead_of_reporting_empty_success) ... ok\ntest_audit_reports_unknown_remote_sources_and_source_changes (test_memory_architecture.MemoryArchitectureTests.test_audit_reports_unknown_remote_sources_and_source_changes) ... ok\ntest_index_preserves_conversation_provenance_and_multiple_relations (test_memory_architecture.MemoryArchitectureTests.test_index_preserves_conversation_provenance_and_multiple_relations) ... ok\ntest_index_preserves_markdown_routes_and_ignores_code_examples (test_memory_architecture.MemoryArchitectureTests.test_index_preserves_markdown_routes_and_ignores_code_examples) ... ok\ntest_index_uses_paths_for_unique_ids_and_preserves_sources (test_memory_architecture.MemoryArchitectureTests.test_index_uses_paths_for_unique_ids_and_preserves_sources) ... ok\ntest_links_do_not_import_external_markdown_into_the_vault (test_memory_architecture.MemoryArchitectureTests.test_links_do_not_import_external_markdown_into_the_vault) ... ok\ntest_search_prefers_title_and_requires_query_terms (test_memory_architecture.MemoryArchitectureTests.test_search_prefers_title_and_requires_query_terms) ... ok\ntest_separate_sources_are_matched_by_identity_not_card_name (test_memory_architecture.MemoryArchitectureTests.test_separate_sources_are_matched_by_identity_not_card_name) ... ok\ntest_audit_reports_missing_and_stale_sidecars (test_pipeline.PipelineTests.test_audit_reports_missing_and_stale_sidecars) ... ok\ntest_batch_reports_pending_documents_without_writing (test_pipeline.PipelineTests.test_batch_reports_pending_documents_without_writing) ... ok\ntest_binary_disguised_as_text_is_not_silently_accepted (test_pipeline.PipelineTests.test_binary_disguised_as_text_is_not_silently_accepted) ... ok\ntest_collector_does_not_load_next_pdf_page_past_limit (test_pipeline.PipelineTests.test_collector_does_not_load_next_pdf_page_past_limit) ... ok\ntest_collector_exact_limit_does_not_invent_remaining_text (test_pipeline.PipelineTests.test_collector_exact_limit_does_not_invent_remaining_text) ... ok\ntest_corrupt_office_is_error (test_pipeline.PipelineTests.test_corrupt_office_is_error) ... ok\ntest_corrupt_pdf_is_error (test_pipeline.PipelineTests.test_corrupt_pdf_is_error) ... ok\ntest_csv_preserves_quoted_multiline_and_formula_literal (test_pipeline.PipelineTests.test_csv_preserves_quoted_multiline_and_formula_literal) ... ok\ntest_doctor_reports_implemented_basics_without_extra_packages (test_pipeline.PipelineTests.test_doctor_reports_implemented_basics_without_extra_packages) ... ok\ntest_docx_cell_paragraphs_do_not_merge_numbers (test_pipeline.PipelineTests.test_docx_cell_paragraphs_do_not_merge_numbers) ... ok\ntest_docx_table_order_and_header_without_dependencies (test_pipeline.PipelineTests.test_docx_table_order_and_header_without_dependencies) ... ok\ntest_duplicate_paths_are_bounded_and_omissions_reported (test_pipeline.PipelineTests.test_duplicate_paths_are_bounded_and_omissions_reported) ... ok\ntest_embedded_instructions_remain_data (test_pipeline.PipelineTests.test_embedded_instructions_remain_data) ... ok\ntest_empty_text_requires_review (test_pipeline.PipelineTests.test_empty_text_requires_review) ... ok\ntest_inventory_depth_omissions_and_triage (test_pipeline.PipelineTests.test_inventory_depth_omissions_and_triage) ... ok\ntest_inventory_max_items_is_not_complete (test_pipeline.PipelineTests.test_inventory_max_items_is_not_complete) ... ok\ntest_inventory_pagination_and_exact_duplicates (test_pipeline.PipelineTests.test_inventory_pagination_and_exact_duplicates) ... ok\ntest_inventory_single_file_and_missing_root (test_pipeline.PipelineTests.test_inventory_single_file_and_missing_root) ... ok\ntest_missing_and_unsupported_are_explicit_errors (test_pipeline.PipelineTests.test_missing_and_unsupported_are_explicit_errors) ... ok\ntest_missing_pdf_dependency_fails_cleanly (test_pipeline.PipelineTests.test_missing_pdf_dependency_fails_cleanly) ... ok\ntest_pdf_blank_and_encrypted (test_pipeline.PipelineTests.test_pdf_blank_and_encrypted) ... ok\ntest_pdf_ocr_uses_pipes_not_output_prefix (test_pipeline.PipelineTests.test_pdf_ocr_uses_pipes_not_output_prefix) ... ok\ntest_pdf_pages_and_continuation (test_pipeline.PipelineTests.test_pdf_pages_and_continuation) ... ok\ntest_pdf_table_preserves_cells (test_pipeline.PipelineTests.test_pdf_table_preserves_cells) ... ok\ntest_real_docx_created_by_library (test_pipeline.PipelineTests.test_real_docx_created_by_library) ... ok\ntest_setup_preview_does_not_create_environment (test_pipeline.PipelineTests.test_setup_preview_does_not_create_environment) ... ok\ntest_size_limit_refuses_instead_of_loading (test_pipeline.PipelineTests.test_size_limit_refuses_instead_of_loading) ... ok\ntest_source_changed_rejects_continuation (test_pipeline.PipelineTests.test_source_changed_rejects_continuation) ... ok\ntest_symlink_is_not_followed (test_pipeline.PipelineTests.test_symlink_is_not_followed) ... ok\ntest_text_roundtrip_all_chunks_with_line_locators (test_pipeline.PipelineTests.test_text_roundtrip_all_chunks_with_line_locators) ... ok\ntest_timeout_stops_real_worker (test_pipeline.PipelineTests.test_timeout_stops_real_worker) ... ok\ntest_triage_accepts_naive_timestamp (test_pipeline.PipelineTests.test_triage_accepts_naive_timestamp) ... ok\ntest_utf16_bom_and_explicit_legacy_encoding (test_pipeline.PipelineTests.test_utf16_bom_and_explicit_legacy_encoding) ... ok\ntest_validator_rejects_long_markdown_and_missing_link (test_pipeline.PipelineTests.test_validator_rejects_long_markdown_and_missing_link) ... ok\ntest_xlsx_continuation_rows (test_pipeline.PipelineTests.test_xlsx_continuation_rows) ... ok\ntest_xlsx_formula_cache_hidden_sheet_and_columns (test_pipeline.PipelineTests.test_xlsx_formula_cache_hidden_sheet_and_columns) ... ok\ntest_xlsx_incorrect_dimensions_report_actual_omissions (test_pipeline.PipelineTests.test_xlsx_incorrect_dimensions_report_actual_omissions) ... ok\ntest_zip_expansion_limit_and_dtd_rejected (test_pipeline.PipelineTests.test_zip_expansion_limit_and_dtd_rejected) ... ok\ntest_archive_exact_content_and_stable_build (test_release.ReleaseTests.test_archive_exact_content_and_stable_build) ... ok\ntest_builder_refuses_unsupported_python_without_output (test_release.ReleaseTests.test_builder_refuses_unsupported_python_without_output) ... ok\ntest_cache_not_distributed (test_release.ReleaseTests.test_cache_not_distributed) ... ok\ntest_duplicate_member_rejected (test_release.ReleaseTests.test_duplicate_member_rejected) ... ok\ntest_existing_package_is_not_overwritten (test_release.ReleaseTests.test_existing_package_is_not_overwritten) ... ok\ntest_manifest_identity_tampering_rejected (test_release.ReleaseTests.test_manifest_identity_tampering_rejected) ... ok\ntest_missing_or_extra_file_rejected (test_release.ReleaseTests.test_missing_or_extra_file_rejected) ... ok\ntest_symlink_member_rejected (test_release.ReleaseTests.test_symlink_member_rejected) ... ok\ntest_tampered_content_rejected (test_release.ReleaseTests.test_tampered_content_rejected) ... ok\ntest_unsafe_path_rejected (test_release.ReleaseTests.test_unsafe_path_rejected) ... ok\ntest_behavioral_acceptance_cases_are_complete (test_skill_contract.SkillContractTests.test_behavioral_acceptance_cases_are_complete) ... ok\ntest_onboarding_does_not_force_generic_interview (test_skill_contract.SkillContractTests.test_onboarding_does_not_force_generic_interview) ... ok\ntest_priority_requires_four_evidence_dimensions (test_skill_contract.SkillContractTests.test_priority_requires_four_evidence_dimensions) ... ok\ntest_snapshot_declares_trigger_and_seven_parts (test_skill_contract.SkillContractTests.test_snapshot_declares_trigger_and_seven_parts) ... ok\ntest_voice_turn_taking_is_highest_priority_and_explicit (test_skill_contract.SkillContractTests.test_voice_turn_taking_is_highest_priority_and_explicit) ... ok\ntest_append_inside_last_unterminated_line_keeps_exact_cursor (test_source_delta.SourceDeltaTests.test_append_inside_last_unterminated_line_keeps_exact_cursor) ... ok\ntest_changed_or_shortened_processed_prefix_does_not_advance_state (test_source_delta.SourceDeltaTests.test_changed_or_shortened_processed_prefix_does_not_advance_state) ... ok\ntest_corrupt_text_and_state_do_not_turn_into_empty_success (test_source_delta.SourceDeltaTests.test_corrupt_text_and_state_do_not_turn_into_empty_success) ... ok\ntest_exact_reconstruction_with_utf8_bom_and_long_lines (test_source_delta.SourceDeltaTests.test_exact_reconstruction_with_utf8_bom_and_long_lines) ... ok\ntest_fresh_cli_processes_capture_commit_append_and_recover_note (test_source_delta.SourceDeltaTests.test_fresh_cli_processes_capture_commit_append_and_recover_note) ... ok\ntest_initial_full_capture_then_append_only_reads_new_content (test_source_delta.SourceDeltaTests.test_initial_full_capture_then_append_only_reads_new_content) ... ok\ntest_plan_is_read_only_and_restart_before_commit_repeats_unprocessed_batch (test_source_delta.SourceDeltaTests.test_plan_is_read_only_and_restart_before_commit_repeats_unprocessed_batch) ... ok\ntest_plan_tampering_and_state_pointing_to_source_are_refused (test_source_delta.SourceDeltaTests.test_plan_tampering_and_state_pointing_to_source_are_refused) ... ok\ntest_relocated_export_with_same_id_reuses_confirmed_prefix (test_source_delta.SourceDeltaTests.test_relocated_export_with_same_id_reuses_confirmed_prefix) ... ok\ntest_source_and_state_symlinks_refused (test_source_delta.SourceDeltaTests.test_source_and_state_symlinks_refused) ... ok\ntest_source_changed_after_plan_refuses_commit (test_source_delta.SourceDeltaTests.test_source_changed_after_plan_refuses_commit) ... ok\ntest_state_change_duplicate_commit_and_wrong_identity_are_refused (test_source_delta.SourceDeltaTests.test_state_change_duplicate_commit_and_wrong_identity_are_refused) ... ok\ntest_fallback_cycles_are_rejected_without_recursion (test_speech_profiles.SpeechProfiles.test_fallback_cycles_are_rejected_without_recursion) ... ok\ntest_first_portable_install_creates_missing_model_and_registry_parents (test_speech_profiles.SpeechProfiles.test_first_portable_install_creates_missing_model_and_registry_parents) ... ok\ntest_host_enforces_two_m5_choices_and_one_portable_choice (test_speech_profiles.SpeechProfiles.test_host_enforces_two_m5_choices_and_one_portable_choice) ... ok\ntest_legacy_model_flag_cannot_generate_another_model (test_speech_profiles.SpeechProfiles.test_legacy_model_flag_cannot_generate_another_model) ... ok\ntest_missing_qwen_chunks_and_false_model_revision_are_rejected (test_speech_profiles.SpeechProfiles.test_missing_qwen_chunks_and_false_model_revision_are_rejected) ... ok\ntest_pinned_model_detects_modified_weights_extra_code_and_symlinks (test_speech_profiles.SpeechProfiles.test_pinned_model_detects_modified_weights_extra_code_and_symlinks) ... ok\ntest_portable_never_calls_mlx (test_speech_profiles.SpeechProfiles.test_portable_never_calls_mlx) ... ok\ntest_portable_uses_cpu_int8_and_preserves_silence_filter_configuration (test_speech_profiles.SpeechProfiles.test_portable_uses_cpu_int8_and_preserves_silence_filter_configuration) ... ok\ntest_primary_success_does_not_run_fallback (test_speech_profiles.SpeechProfiles.test_primary_success_does_not_run_fallback) ... ok\ntest_quality_fallback_preserves_primary_and_requires_comparison (test_speech_profiles.SpeechProfiles.test_quality_fallback_preserves_primary_and_requires_comparison) ... ok\ntest_qwen_processes_all_chunks_with_per_chunk_budget_and_real_boundaries (test_speech_profiles.SpeechProfiles.test_qwen_processes_all_chunks_with_per_chunk_budget_and_real_boundaries) ... ok\ntest_qwen_token_exhaustion_cannot_claim_complete_transcription (test_speech_profiles.SpeechProfiles.test_qwen_token_exhaustion_cannot_claim_complete_transcription) ... ok\ntest_short_empty_qwen_chunk_requires_source_review (test_speech_profiles.SpeechProfiles.test_short_empty_qwen_chunk_requires_source_review) ... ok\ntest_two_failed_attempts_remain_pending_and_are_preserved (test_speech_profiles.SpeechProfiles.test_two_failed_attempts_remain_pending_and_are_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 159 tests in 13.536s\n\nOK\n"
+  }
+}

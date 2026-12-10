@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FDE inventory 2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "root",
+    "read_only",
+    "files",
+    "directories",
+    "bytes",
+    "extensions",
+    "modified",
+    "possible_duplicates",
+    "content_duplicates",
+    "skipped",
+    "errors",
+    "coverage_complete",
+    "stopped_by"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "fde-inventory-2"
+    },
+    "root": {
+      "type": "string"
+    },
+    "read_only": {
+      "const": true
+    },
+    "files": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "directories": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "extensions": {
+      "type": "object"
+    },
+    "modified": {
+      "type": "object"
+    },
+    "possible_duplicates": {
+      "type": "array"
+    },
+    "content_duplicates": {
+      "type": "array"
+    },
+    "skipped": {
+      "type": "array"
+    },
+    "errors": {
+      "type": "array"
+    },
+    "entries": {
+      "type": "array"
+    },
+    "entries_total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "entries_truncated": {
+      "type": "boolean"
+    },
+    "coverage_complete": {
+      "type": "boolean"
+    },
+    "stopped_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

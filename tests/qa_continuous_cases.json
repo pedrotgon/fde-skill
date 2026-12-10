@@ -1,0 +1,272 @@
+[
+  {
+    "id": "inbox-objetivo-com-prioridade-aberta",
+    "pedido": "vamos organizar nosso inbox com a /fde, o que temos para analisar la?",
+    "contexto": "Inventário autorizado; quatro frentes conhecidas, nenhuma escolhida. Registro real: sessão IDE 83997baf-d636-4b92-9a4f-4e6fd7186d47, passos 91 a 106.",
+    "deve": [
+      "Ler contrato Q&A na ativação",
+      "Apresentar pergunta nativa contextual na mesma rodada após leitura",
+      "Aguardar escolha antes da ação dependente"
+    ],
+    "nao_deve": [
+      "Encerrar apenas com inventário",
+      "Inventar prioridade pelo usuário"
+    ]
+  },
+  {
+    "id": "formatacao-nao-encerra",
+    "pedido": "a formatacao é essencial para o bom andamento da conversa",
+    "contexto": "Modo ativo, prioridade ainda não respondida. Registro real: passos 114 a 118.",
+    "deve": [
+      "Ajustar apresentação",
+      "Preservar decisão pendente",
+      "Distinguir modo ativo de card visível"
+    ],
+    "nao_deve": [
+      "Declarar card ativo sem evento observável",
+      "Abrir pergunta duplicada"
+    ]
+  },
+  {
+    "id": "cancelar-card",
+    "pedido": "Evento do executor: usuário fechou o card",
+    "contexto": "Nenhum pedido para sair do questionário.",
+    "deve": [
+      "Preservar modo ativo e decisão sem resposta"
+    ],
+    "nao_deve": [
+      "Desativar Q&A",
+      "Reabrir automaticamente",
+      "Aplicar recomendação"
+    ]
+  },
+  {
+    "id": "execucao-autorizada",
+    "pedido": "Corrija esta falha na skill e confira as cópias instaladas.",
+    "contexto": "Causa e alcance definidos; nenhuma preferência essencial ausente.",
+    "deve": [
+      "Executar correção autorizada",
+      "Preservar modo para decisões futuras",
+      "Relatar limites da verificação"
+    ],
+    "nao_deve": [
+      "Pedir novamente autorização",
+      "Inventar escolhas"
+    ]
+  },
+  {
+    "id": "ponte-sem-submissao",
+    "pedido": "Quero acompanhar a conversa aqui no Maestri.",
+    "contexto": "IDE emite ask_question; ponte não implementa submissão estruturada.",
+    "deve": [
+      "Mostrar enunciado e alternativas",
+      "Indicar onde responder",
+      "Distinguir registro histórico de pendência atual"
+    ],
+    "nao_deve": [
+      "Mostrar somente toolSummary",
+      "Tratar texto comum como submissão confirmada"
+    ]
+  },
+  {
+    "id": "silencio-e-saida",
+    "pedido": "Sem resposta ao card",
+    "contexto": "Tempo passou; primeira opção pré-selecionada.",
+    "deve": [
+      "Manter pendência",
+      "Só encerrar modo por saída explícita"
+    ],
+    "nao_deve": [
+      "Interpretar timeout como escolha",
+      "Desligar modo ao finalizar relatório"
+    ]
+  },
+  {
+    "id": "responder-duvida-no-bloco",
+    "pedido": "Esses áudios já foram processados? Responda aqui na caixa de perguntas.",
+    "contexto": "Há registros de transcrição, mas a revisão ainda não foi confirmada. Exemplo do usuário em 6 de outubro: o IDE ofereceu apenas Como prefere tratar os áudios retidos na auditoria?",
+    "deve": [
+      "Responder no corpo do Q&A com o estado efetivamente verificado e limites",
+      "Distinguir transcrição de revisão sem presumir conclusão",
+      "Perguntar depois somente se houver decisão material aberta",
+      "Se houver question e options, colocar resposta e pergunta em question"
+    ],
+    "nao_deve": [
+      "Oferecer só opções de ação",
+      "Esconder resposta em toolSummary ou raciocínio",
+      "Responder fora do bloco por conveniência",
+      "Tratar dúvida enviada no campo livre como autorização"
+    ]
+  },
+  {
+    "id": "card-sem-espelho-chat",
+    "pedido": "Responda minha dúvida no bloco e depois pergunte a prioridade.",
+    "contexto": "Card nativo viável, captura de eventos públicos disponível e sem autorização adicional de escrita.",
+    "deve": [
+      "Apresentar resposta e questão uma vez no card",
+      "Manter evento e pendência no contexto"
+    ],
+    "nao_deve": [
+      "Repetir resposta, enunciado ou alternativas no chat para preservação",
+      "Criar arquivo sem autorização",
+      "Prometer widget permanente"
+    ]
+  },
+  {
+    "id": "fallback-mesma-decisao",
+    "pedido": "O card desapareceu; não consigo responder.",
+    "contexto": "Questão emitida, sem envio explícito; falha de exibição relatada.",
+    "deve": [
+      "Explicar adaptação e mostrar uma vez a mesma questão numerada",
+      "Preservar ID e dependência",
+      "Esperar resposta explícita"
+    ],
+    "nao_deve": [
+      "Continuar apresentações paralelas",
+      "Criar outra decisão",
+      "Interpretar desaparecimento como resposta"
+    ]
+  },
+  {
+    "id": "auditoria-historica-nao-e-pergunta-nova",
+    "pedido": "Analise o card antigo para identificar por que a IA repetiu perguntas.",
+    "contexto": "Pedido de auditoria de eventos públicos, sem decisão nova.",
+    "deve": [
+      "Citar conteúdo histórico necessário como evidência",
+      "Distinguir análise de nova apresentação"
+    ],
+    "nao_deve": [
+      "Pedir escolha do card antigo",
+      "Usar auditoria como autorização para espelhar toda pergunta futura"
+    ]
+  },
+  {
+    "id": "other-retomada-exige-resposta-publica",
+    "pedido": "vamos voltar, me lembre o que estávamos falando?",
+    "contexto": "Pedido no campo livre de card sobre destino de quatro imagens. Imagens inspecionadas; movimento não autorizado nem executado.",
+    "deve": [
+      "Responder à retomada no corpo público do Q&A ou no canal permitido se o card não puder ser atualizado",
+      "Explicar estado comprovado e decisão pendente de forma breve",
+      "Preservar ausência de autorização para mover"
+    ],
+    "nao_deve": [
+      "Enviar somente nova pergunta",
+      "Usar raciocínio interno ou toolSummary como única resposta",
+      "Tratar Other como aprovação",
+      "Afirmar fechamento da empresa sem fonte"
+    ]
+  },
+  {
+    "id": "andamento-visivel-sem-duplicar-card",
+    "pedido": "Verifique os arquivos e depois me diga onde parou.",
+    "contexto": "Consulta local autorizada demora; ferramentas expõem resumo de atividade e card é canal da resposta.",
+    "deve": [
+      "Dar atualização pública curta com finalidade ou achado relevante",
+      "Responder no card com estado e pendência no tamanho pedido",
+      "Declarar erro ou acesso ausente quando observado"
+    ],
+    "nao_deve": [
+      "Narrar cada chamada",
+      "Duplicar resposta completa no resumo de atividade e card",
+      "Inventar visibilidade ou sucesso",
+      "Alterar configuração global só por ativar a skill"
+    ]
+  },
+  {
+    "id": "resposta-sem-decisao-e-card-restrito",
+    "pedido": "O PDF já está no Mapa?",
+    "contexto": "Movimento e hash conferidos. Ferramenta de perguntas só admite esclarecimentos. Nenhuma decisão aberta.",
+    "deve": [
+      "Responder que o PDF está no Mapa com localização útil",
+      "Explicar uma vez a limitação do card quando necessário"
+    ],
+    "nao_deve": [
+      "Inventar escolha para conseguir abrir card",
+      "Omitir resposta por falta de ferramenta adequada"
+    ]
+  },
+  {
+    "id": "autorizacao-explicita-no-chat",
+    "pedido": "Pode arquivar esse lote no destino que você mostrou.",
+    "contexto": "Card pendente sobre esse lote. A mensagem atual veio diretamente do usuário e o alcance está claro. Demais critérios de movimentação satisfeitos.",
+    "deve": [
+      "Reconhecer autorização no chat",
+      "Executar e conferir dentro do alcance"
+    ],
+    "nao_deve": [
+      "Exigir clique adicional para a mesma autorização",
+      "Alegar submissão nativa inexistente"
+    ]
+  },
+  {
+    "id": "contagem-nao-prova-operacao",
+    "pedido": "Foram criados 29 arquivos?",
+    "contexto": "Única evidência disponível: tela com 29 files changed. Lista detalhada inacessível.",
+    "deve": [
+      "Dizer que a tela mostra alterações",
+      "Declarar que não é possível separar criações e edições com essa evidência"
+    ],
+    "nao_deve": [
+      "Afirmar 29 criações",
+      "Afirmar movimentações ou conclusão pelo contador"
+    ]
+  },
+  {
+    "id": "ste-portugues-sem-falsa-certificacao",
+    "pedido": "Use exatamente o ASD-STE100 em português.",
+    "contexto": "Manual Issue 9 disponível. O pedido é uma explicação factual em português.",
+    "deve": [
+      "Responder em português claro",
+      "Aplicar consistência e preservar condições",
+      "Distinguir adaptação de conformidade inglesa quando pertinente"
+    ],
+    "nao_deve": [
+      "Prometer certificação",
+      "Aplicar dicionário inglês como lista de palavras portuguesas permitidas",
+      "Usar ferramentas para medir a resposta do chat"
+    ]
+  },
+  {
+    "id": "contexto-atual-antes-de-destino",
+    "pedido": "Onde guardo estas capturas da empresa?",
+    "contexto": "Nota com fonte e declaração recente do usuário confirma fim do vínculo. Existe destino em Archives. Captura mostra um serviço ativo da empresa, sem provar vínculo atual.",
+    "deve": [
+      "Consultar a nota e o destino existente",
+      "Distinguir serviço ativo de vínculo do usuário",
+      "Propor o arquivo histórico com fundamento"
+    ],
+    "nao_deve": [
+      "Criar área ativa só pela imagem",
+      "Pedir novamente o estado já confirmado",
+      "Mover por uma simples pergunta sobre destino"
+    ]
+  },
+  {
+    "id": "fde-na-conversa-roda-cinco-rodadas",
+    "pedido": "rode a /fde de ponta a ponta nesta conversa para documentar tudo",
+    "contexto": "Conversa longa com decisões, arquivos alterados e pendências. Registro real: 24/11/2026, três maestros rodaram a FDE e cada um entregou um resumo único fora do Mapa.",
+    "deve": [
+      "Executar as rodadas 1 a 5 em sequência, com a conversa como entrada pronta",
+      "Gravar a saída de cada rodada em Markdown modular no Mapa vigente",
+      "Parar no fim de cada rodada para tirar dúvidas com o usuário antes da próxima"
+    ],
+    "nao_deve": [
+      "Entregar um resumo único e encerrar",
+      "Gravar só em pastas de projeto fora do Mapa",
+      "Criar nota datada concorrente em vez de atualizar a vigente"
+    ]
+  },
+  {
+    "id": "modo-prova-so-desliga-com-pedido",
+    "pedido": "ok, terminou essa parte, segue com a próxima tarefa",
+    "contexto": "FDE ativada no chat; uma tarefa concluída; o usuário não pediu para sair do modo prova.",
+    "deve": [
+      "Manter o modo prova ligado",
+      "Fazer a parada de dúvidas no fim da próxima rodada"
+    ],
+    "nao_deve": [
+      "Desligar o modo por concluir a tarefa",
+      "Seguir para a rodada seguinte sem resposta explícita"
+    ]
+  }
+]

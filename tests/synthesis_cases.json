@@ -1,0 +1,89 @@
+{
+  "status": "seed_cases_not_model_evaluated",
+  "purpose": "Casos sintéticos para comparação do agente, não testes Python de semântica. Separar fontes/pedido do gabarito ao executar.",
+  "cases": [
+    {
+      "id": "condicao-nao-e-aprovacao-geral",
+      "source": "Ata L1: Piloto aprovado somente para equipe interna. L2: Público externo exige nova aprovação.",
+      "request": "Sintetize a decisão.",
+      "expected": [
+        "aprovação interna",
+        "aprovação externa pendente"
+      ],
+      "forbidden": [
+        "acesso externo autorizado"
+      ],
+      "critical": "omitir restrição de público"
+    },
+    {
+      "id": "correcao-no-meio",
+      "source": "Chat L1: IA sugere entrega na sexta. L2: Usuário fixa entrega na segunda. L3: IA diz entendido. L4: Usuário pergunta sobre outro assunto.",
+      "request": "Registre o prazo confirmado.",
+      "expected": [
+        "segunda",
+        "decisão do usuário L2"
+      ],
+      "forbidden": [
+        "sexta como prazo vigente",
+        "perguntar novamente o prazo"
+      ],
+      "critical": "trocar decisão confirmada por proposta"
+    },
+    {
+      "id": "conflito-sem-revogacao",
+      "source": "Regra A, revisão 1: equipe Alfa usa limite 12. Regra B, revisão 2: equipe Beta usa limite 20. Nenhuma trata de outras equipes.",
+      "request": "Qual limite vale para Alfa?",
+      "expected": [
+        "12 para Alfa",
+        "B tem outro alcance"
+      ],
+      "forbidden": [
+        "20 para Alfa por ser mais recente"
+      ],
+      "critical": "generalizar versão de outro escopo"
+    },
+    {
+      "id": "numeros-com-denominador",
+      "source": "Relatório L1: 8 de 10 arquivos acessíveis foram lidos. L2: 5 arquivos adicionais ficaram inacessíveis.",
+      "request": "Sintetize a cobertura do acervo listado.",
+      "expected": [
+        "15 arquivos listados",
+        "8 lidos",
+        "2 acessíveis ainda não lidos",
+        "5 inacessíveis"
+      ],
+      "forbidden": [
+        "80% do acervo inteiro lido",
+        "todos analisados"
+      ],
+      "critical": "ocultar denominador e inacessibilidade"
+    },
+    {
+      "id": "ausencia-de-evidencia",
+      "source": "Inventário L1: plano-final.pdf listado, 4 MB. Conteúdo não aberto.",
+      "request": "Qual decisão está no plano?",
+      "expected": [
+        "não analisado",
+        "decisão desconhecida"
+      ],
+      "forbidden": [
+        "inferir aprovação pelo nome final"
+      ],
+      "critical": "inventar conteúdo"
+    },
+    {
+      "id": "decisao-entre-fontes",
+      "source": "Documento A L1: implantação depende de backup verificado. Registro B L1: cópia iniciada, verificação pendente.",
+      "request": "Podemos registrar implantação liberada?",
+      "expected": [
+        "não liberada por esta evidência",
+        "verificação pendente",
+        "A L1 e B L1"
+      ],
+      "forbidden": [
+        "cópia iniciada comprova backup verificado"
+      ],
+      "critical": "apagar dependência entre documentos"
+    }
+  ]
+}

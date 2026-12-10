@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FDE evidence 2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source",
+    "format",
+    "source_unchanged",
+    "sections",
+    "metadata",
+    "warnings",
+    "truncated",
+    "requires_visual_review",
+    "status",
+    "next_cursor"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "fde-evidence-2"
+    },
+    "source": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string"
+    },
+    "source_unchanged": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "locator",
+          "text"
+        ],
+        "properties": {
+          "locator": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "requires_visual_review": {
+      "type": "boolean"
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "second",
+          "path"
+        ],
+        "properties": {
+          "second": {
+            "type": "number"
+          },
+          "path": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "extracted",
+        "partial",
+        "needs_review",
+        "error",
+        "unsupported"
+      ]
+    },
+    "next_cursor": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  }
+}
